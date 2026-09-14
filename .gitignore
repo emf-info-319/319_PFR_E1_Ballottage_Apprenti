@@ -1,0 +1,28 @@
+# Système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Éditeur / IDE
+.vscode/
+.idea/
+*.iml
+
+# Java / compilation
+*.class
+bin/
+out/
+target/
+build/
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Environnement local
+.env
+.env.*
+
